@@ -1,0 +1,13 @@
+# Only for the early KG/RAG experiments in exploratory/ (versions not recorded)
+FlagEmbedding
+langchain-community
+langchain-google-genai
+langchain-neo4j
+langchain-text-splitters
+neo4j
+pytz
+seaborn
+tenacity
+torch
+tqdm
+transformers
