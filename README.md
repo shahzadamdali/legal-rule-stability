@@ -14,7 +14,7 @@ Five models (Gemini 3.1 Flash-Lite, GPT-5 mini, Claude Haiku 4.5, Llama 4 Scout,
 
 ## Data (not included)
 
-The full study data are not in this repository. `data_slim.zip`, if present, holds only the files and columns that `reproduce_paper.py` reads; unzip it here (`unzip data_slim.zip`) to get `data/`. It cannot be used to run the pipeline.
+The full study data are not in this repository. `data_slim.zip`, if present, holds only the files and columns that `reproduce_paper.py` reads; unzip it here (`unzip data_slim.zip`) to get `data/`. It cannot be used to run the pipeline. If you want the full study data, please email the author(s).
 
 The question text comes from [Bar Exam QA](https://huggingface.co/datasets/reglab/barexam_qa) (Zheng et al.), listed as CC BY-SA 4.0. The files here are cut down from it and include model-edited versions of the questions; keep the attribution and licence with them.
 
